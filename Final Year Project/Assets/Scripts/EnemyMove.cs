@@ -97,14 +97,30 @@ public class EnemyMove : MonoBehaviour
     {
         approach = true;
         targetLocation = EnemyLoc.position.x - (EnemyLoc.position.x - PlayerLoc.position.x)*distRatio;
+
+        if (targetLocation <= -8.4) targetLocation = -8.4f;
+        if (targetLocation >= 8.4) targetLocation = 8.4f;
         //Debug.Log(distRatio);
         //Debug.Log(EnemyLoc.position.x);
         //Debug.Log(PlayerLoc.position.x);
         //Debug.Log(targetLocation);
     }
 
-    public float getPlayerDistance()
+    public void SetTargetLocation (float location){
+        approach = true;
+        targetLocation = location;
+        }
+    
+
+
+
+    public float GetPlayerDistance()
     {
-        return (EnemyLoc.position.x - PlayerLoc.position.x);
+        //Debug.Log(EnemyLoc.position.x - PlayerLoc.position.x);
+        return EnemyLoc.position.x - PlayerLoc.position.x;
     }
+
+    public float GetPlayerLocation() {return PlayerLoc.position.x;}
+
+    public bool IsApproaching(){return approach;}
 }

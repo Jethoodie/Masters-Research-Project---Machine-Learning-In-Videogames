@@ -10,5 +10,6 @@ public enum ActionToDo
 	DashToward,
 	DashAway,
 	Shield,
-	Wait
+	Wait,
+	End
 }

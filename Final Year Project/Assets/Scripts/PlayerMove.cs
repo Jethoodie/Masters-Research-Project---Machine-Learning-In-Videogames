@@ -57,6 +57,14 @@ public class PlayerMove : MonoBehaviour
         isDashing = true;
         dashTimeLeft = dashLength;
         nextDashTime = Time.time + 1f/dashRate;
+        if (MainManager.Instance.botState)
+        {
+            bool towardsDash = (MainManager.InstanceEC.move.GetPlayerDistance() >= 0 && controller.getDirection())
+                            || (MainManager.InstanceEC.move.GetPlayerDistance() < 0 && !controller.getDirection());
+            Debug.Log("We Are Dashing Towards:" + towardsDash);
+            if (towardsDash) combat.CheckComboRoutine(2);
+            else combat.CheckComboRoutine(3);
 
+        }
     }
 }

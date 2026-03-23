@@ -1,6 +1,7 @@
 using UnityEngine;
 using UnityEngine.SceneManagement;
 using System.Collections;
+using System.Collections.Generic;
 using Unity.Behavior;
 
 public class EnemyCombat : MonoBehaviour
@@ -16,7 +17,7 @@ public class EnemyCombat : MonoBehaviour
     public Vector2 attackSize = new Vector2(1.5f, 0.8f);
     public Vector2 attackSizeH = new Vector2(1.5f, 0.8f);
     public int eMaxHealth = 100;
-    int currentHealth;
+    public int currentHealth;
     public int HeavyDmg = 20;
     public int LightDmg = 7;
     public float attackRateL = 2f;
@@ -36,6 +37,7 @@ public class EnemyCombat : MonoBehaviour
     public StatusBar staminaBar;
     public StatusBar shieldBar;
     public Transform shieldMask;
+    public HeavyHitbox hHitbox;
 
     private Coroutine rechargeS;
     private Coroutine rechargeSh;
@@ -47,9 +49,11 @@ public class EnemyCombat : MonoBehaviour
     void Start()
     {
         
-        if(MainManager.Instance != null && !MainManager.Instance.botState){bAgent.enabled = false;
-        Debug.Log("Agent Disabled");
-        botActive = false;}
+        if(MainManager.Instance != null && !MainManager.Instance.botState){
+            bAgent.enabled = false;
+            Debug.Log("Agent Disabled");
+            botActive = false;}
+        MainManager.InstanceEC = this;
         currentHealth = eMaxHealth;
         healthBar.SetMaxStatus(eMaxHealth);
         stamina = maxStamina;
@@ -99,6 +103,23 @@ public class EnemyCombat : MonoBehaviour
         }
     }
 
+    public void botShieldEnable(bool enableS){
+        if (enableS){
+            if (rechargeSh != null) StopCoroutine(rechargeSh);
+                isShielded = true;
+                //Debug.Log("SHIELDED");
+                //Debug.Log(Input.GetKeyDown(KeyCode.S));
+                shieldMask.GetComponent<Renderer>().enabled = true;
+                depleteSh = StartCoroutine(DepleteShield());}
+        else if (shield != 0) {
+            isShielded = false;
+            //Debug.Log("DESHIELDED");
+            if (depleteSh != null) StopCoroutine(depleteSh);
+            rechargeSh = StartCoroutine(RechargeShield(0f));
+            shieldMask.GetComponent<Renderer>().enabled = false;
+        }
+    }
+
             
 
         //if (OnHitHeavy == true) {onHit(attackPointH, attackSizeH, HeavyDmg, true ); OnHitHeavy = false;}
@@ -106,9 +127,12 @@ public class EnemyCombat : MonoBehaviour
 
     public void PickAttack(int isH)
     {
-        if (isH == 1) {onHit(attackPointH, attackSizeH, HeavyDmg, true );}
+        //if (isH == 1) {onHit(attackPointH, attackSizeH, HeavyDmg, true );}
+        if(isH == 1){hHitbox.enableMe(true);}
         else {onHit(attackPoint, attackSize, LightDmg, false);}
     }
+
+    public void disableHitbox(){hHitbox.enableMe(false);}
 
     public void LightAttack()
     {
@@ -157,7 +181,7 @@ public class EnemyCombat : MonoBehaviour
         Collider2D[] hitEnemies = Physics2D.OverlapBoxAll(point.position, size, 0f, enemyLayers);
 
         foreach(Collider2D enemy in hitEnemies){
-            Debug.Log("We hit" + enemy.name);
+            //Debug.Log("We hit" + enemy.name);
             enemy.GetComponent<PlayerCombat>().TakeDamage(dmg, isH);
         }
     }
@@ -171,6 +195,7 @@ public class EnemyCombat : MonoBehaviour
 
     public void TakeDamage(int damage, bool isHeavy){
         if (isShielded == false){
+            if (MainManager.Instance.inDef)
             currentHealth -= damage;
             healthBar.SetStatus(currentHealth);
 
@@ -206,10 +231,13 @@ public class EnemyCombat : MonoBehaviour
         return false;
     }
 
+    public int GetStamina(){return stamina;}
+
     void Die(){
         Debug.Log("Enemy Dead");
-        MainManager.Instance.SaveStoredData();
-        SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex + 1);
+        if (MainManager.InstancePC.combo.Count >= 3){MainManager.Instance.TakeCombo(MainManager.InstancePC.combo);
+        MainManager.InstancePC.combo = new List<string>{};}
+        MainManager.Instance.RoundEnd(false);
     }
 
     //Enumerators for Shield and Stamina:

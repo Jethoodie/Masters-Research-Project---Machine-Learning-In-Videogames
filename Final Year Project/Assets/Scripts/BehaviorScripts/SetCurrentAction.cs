@@ -23,6 +23,7 @@ public partial class SetCurrentAction : Action
         //List<string> Actions = Blackboard.GetVariable<List<string>>("NewestAction");
         if((NewestAction.Value).Count != 0){
             string first = NewestAction.Value[0];
+            //Debug.Log(first[0]);
             NewestAction.Value.RemoveAt(0);
             if(first == "J"){
                 CurrentAction.Value = ActionToDo.Jump;
@@ -39,13 +40,17 @@ public partial class SetCurrentAction : Action
             else if (first == "DA"){
                 CurrentAction.Value = ActionToDo.DashAway;
             }
-            else if (first[0].Equals("S"))
+            else if (first == "E"){CurrentAction.Value=ActionToDo.DashAway;
+            MainManager.Instance.UpdateCombo();}
+            else if (first.StartsWith("S"))
             {
+                //Debug.Log("SHIELD");
                 CurrentAction.Value = ActionToDo.Shield;
                 bool success = float.TryParse(first.Substring(1), out float tempVal);
                 ShieldTime.Value = tempVal;
                 if (success == false){
                     WaitTime.Value = 0;
+                    Debug.Log("UNSUCCSESFUL");
                 }
             }
             else

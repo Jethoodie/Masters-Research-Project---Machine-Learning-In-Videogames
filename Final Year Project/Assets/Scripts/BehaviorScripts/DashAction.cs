@@ -19,8 +19,8 @@ public partial class DashAction : Action
     protected override Status OnUpdate()
     {
         if (Away){
-            if ((moveScript.Value.getPlayerDistance() >= 0f && moveScript.Value.Econtroller.getDirection()) 
-            ||  (moveScript.Value.getPlayerDistance() < 0f && !moveScript.Value.Econtroller.getDirection())){
+            if ((moveScript.Value.GetPlayerDistance() >= 0f && moveScript.Value.Econtroller.getDirection()) 
+            ||  (moveScript.Value.GetPlayerDistance() < 0f && !moveScript.Value.Econtroller.getDirection())){
                 moveScript.Value.Dash();
             }
             else{
@@ -29,8 +29,8 @@ public partial class DashAction : Action
             }
         }
         else{
-            if ((moveScript.Value.getPlayerDistance() >= 0f && moveScript.Value.Econtroller.getDirection()) 
-            ||  (moveScript.Value.getPlayerDistance() < 0f && !moveScript.Value.Econtroller.getDirection())){
+            if ((moveScript.Value.GetPlayerDistance() >= 0f && moveScript.Value.Econtroller.getDirection()) 
+            ||  (moveScript.Value.GetPlayerDistance() < 0f && !moveScript.Value.Econtroller.getDirection())){
                 moveScript.Value.Dash();
                 moveScript.Value.Econtroller.Flip();
             }

@@ -1,5 +1,7 @@
 using UnityEngine;
 using System.Collections;
+using System.Collections.Generic;
+using UnityEngine.SceneManagement;
 
 public class PlayerCombat : MonoBehaviour
 {
@@ -11,7 +13,7 @@ public class PlayerCombat : MonoBehaviour
     public Vector2 attackSize = new Vector2(1.5f, 0.8f);
     public Vector2 attackSizeH = new Vector2(1.5f, 0.8f);
     public int pMaxHealth = 100;
-    int currentHealth;
+    public int currentHealth;
     public int maxStamina = 100;
     public int chargeRate = 2; //Note this is how much stamina is charged over 0.1 seconds (x10 to get actual rate)
     int stamina;
@@ -31,10 +33,16 @@ public class PlayerCombat : MonoBehaviour
     public StatusBar staminaBar;
     public StatusBar shieldBar;
     public Transform shieldMask;
+    public HeavyHitboxP hHitbox;
+    bool botState;
+    public List<string> combo = new List<string>{};
+    float lastMoveTime;
+    float shieldActiveTime;
 
     private Coroutine rechargeS;
     private Coroutine rechargeSh;
     private Coroutine depleteSh;
+    private Coroutine cTracker;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -46,6 +54,8 @@ public class PlayerCombat : MonoBehaviour
         shield = maxShield;
         shieldBar.SetMaxStatus(maxShield);
         shieldMask.GetComponent<Renderer>().enabled = false;
+        botState = MainManager.Instance.botState;
+        MainManager.InstancePC = this;
     }
 
     // Update is called once per frame
@@ -65,6 +75,7 @@ public class PlayerCombat : MonoBehaviour
                 //Debug.Log("SHIELDED");
                 //Debug.Log(Input.GetKeyDown(KeyCode.S));
                 shieldMask.GetComponent<Renderer>().enabled = true;
+                shieldActiveTime = Time.time;
                 depleteSh = StartCoroutine(DepleteShield());
             }
         }
@@ -74,7 +85,7 @@ public class PlayerCombat : MonoBehaviour
             if (depleteSh != null) StopCoroutine(depleteSh);
             rechargeSh = StartCoroutine(RechargeShield(0f));
             shieldMask.GetComponent<Renderer>().enabled = false;
-
+            CheckComboRoutine(4, Time.time - shieldActiveTime);
         }
         else if (isShielded == true && shield == 0){
             isShielded = false;
@@ -82,6 +93,7 @@ public class PlayerCombat : MonoBehaviour
             if (depleteSh != null) StopCoroutine(depleteSh);
             rechargeSh = StartCoroutine(RechargeShield(1f));
             shieldMask.GetComponent<Renderer>().enabled = false;
+            CheckComboRoutine(4, Time.time - shieldActiveTime);
         }
     
     }
@@ -90,47 +102,49 @@ public class PlayerCombat : MonoBehaviour
     public void LightAttack()
     {
 
-        if (stamina >= 1){
+        //if (stamina >= 1){
         
-        nextAttackTime = Time.time + 1f / attackRateL;
+        //nextAttackTime = Time.time + 1f / attackRateL;
 
 
         if (!move.isDashing && StaminaCheck(5)) {
         nextAttackTime = Time.time + 1f / attackRateL;
 
+        PromptComboRoutine(0);
         animator.SetTrigger("LightAttack");}
-
-        }
 
     }
 
     public void HeavyAttack()
     {
-        if (stamina >= 1){
+        //if (stamina >= 1){
 
-        nextAttackTime = Time.time + 1f / attackRateH;
+        //nextAttackTime = Time.time + 1f / attackRateH;}
 
         if (!move.isDashing && StaminaCheck(15)) {
         nextAttackTime = Time.time + 1f / attackRateH;
 
+        PromptComboRoutine(1);
         animator.SetTrigger("HeavyAttack");}
-        }
 
 
     }
 
     public void PickAttack(int isH)
     {
-        if (isH == 1) {onHit(attackPointH, attackSizeH, HeavyDmg, true );}
+        //if (isH == 1) {onHit(attackPointH, attackSizeH, HeavyDmg, true );}
+        if(isH == 1){hHitbox.enableMe(true);}
         else {onHit(attackPoint, attackSize, LightDmg, false);}
     }
+
+    public void disableHitbox(){hHitbox.enableMe(false);}
 
     public void onHit(Transform point, Vector2 size, int dmg, bool isH){
 
         Collider2D[] hitEnemies = Physics2D.OverlapBoxAll(point.position, size, 0f, enemyLayers);
 
         foreach(Collider2D enemy in hitEnemies){
-            Debug.Log("We hit" + enemy.name);
+            //Debug.Log("We hit" + enemy.name);
             enemy.GetComponent<EnemyCombat>().TakeDamage(dmg, isH);
         }
     }
@@ -143,12 +157,14 @@ public class PlayerCombat : MonoBehaviour
     public void TakeDamage(int damage, bool isHeavy){
 
         if (isShielded == false){
+            if (MainManager.Instance.inDef)MainManager.Instance.attacksLanded++;
             currentHealth -= damage;
             healthBar.SetStatus(currentHealth);
 
             if(currentHealth <= 0){Die();}
         }
         else if (isShielded == true && isHeavy){
+            if (MainManager.Instance.inDef)MainManager.Instance.attacksLanded++;
             currentHealth -= damage;
             healthBar.SetStatus(currentHealth);
             //Debug.Log("Shield Broken");
@@ -162,6 +178,7 @@ public class PlayerCombat : MonoBehaviour
             shieldMask.GetComponent<Renderer>().enabled = false;
 
         }
+        else{if (MainManager.Instance.inDef)MainManager.Instance.blocksLanded++;}
     }
 
     public bool StaminaCheck(int staminaCost){
@@ -181,6 +198,7 @@ public class PlayerCombat : MonoBehaviour
 
     void Die(){
         Debug.Log("Player Dead");
+        MainManager.Instance.RoundEnd(true);
     }
 
     private IEnumerator RechargeStamina() {
@@ -215,6 +233,70 @@ public class PlayerCombat : MonoBehaviour
             shieldPercent = (float)shield / (float)maxShield;
             shieldMask.localScale = new Vector3(shieldPercent*0.4f, shieldPercent*0.4f, 1f);
             yield return new WaitForSeconds(.1f);
+        }
+    }
+
+    private IEnumerator ComboTracker(int moveNum, float time = 0)
+    {
+        AddToCombo(moveNum, time);
+        lastMoveTime = Time.time;
+        yield return new WaitForSeconds(2f);
+        Debug.Log("Passing over combo");
+        MainManager.Instance.TakeCombo(combo);
+    }
+
+    public void PromptComboRoutine(int mN, float time = 0)
+    {
+        if (cTracker != null) {StopCoroutine(cTracker);}
+        else {MainManager.Instance.eHealthInstance = MainManager.InstanceEC.currentHealth;}
+        cTracker = StartCoroutine(ComboTracker(mN));
+    }
+
+    public void CheckComboRoutine(int mN, float time = 0)
+    {
+        if (cTracker != null)
+        {  
+            StopCoroutine(cTracker);
+            cTracker = StartCoroutine(ComboTracker(mN));
+        }
+    }
+
+    public void AddToCombo(int moveNum, float time)
+    {
+        if (combo.Count == 0){lastMoveTime = Time.time;
+        MainManager.Instance.eHealthInstance = MainManager.InstanceEC.currentHealth;}
+        float currentMoveTime = Time.time;
+        float timeDiff = currentMoveTime - lastMoveTime;
+        if (moveNum == 0) //Light Atk
+        {
+            if (timeDiff <= 0.2 + 1/attackRateL)combo.Add("L");
+            else {combo.Add(string.Format("{0:0.0}", timeDiff-1/attackRateL)); combo.Add("L");}
+        }
+        if (moveNum == 1) //Heavy Atk
+        {
+            if (timeDiff <= 0.2 + 1/attackRateH)combo.Add("H");
+            else {combo.Add(string.Format("{0:0.0}", timeDiff-1/attackRateH)); combo.Add("H");}
+        }
+        if (moveNum == 2) //Dash Toward
+        {
+            if (timeDiff <= 0.2 + 1/move.dashRate)combo.Add("DT");
+            else {combo.Add(string.Format("{0:0.0}", timeDiff-1/move.dashRate)); combo.Add("DT");}
+        }
+        if (moveNum == 3) //Dash Away
+        {
+            if (timeDiff <= 0.2 + 1/move.dashRate)combo.Add("DA");
+            else {combo.Add(string.Format("{0:0.0}", timeDiff-1/move.dashRate)); combo.Add("DA");}
+        }
+        if(moveNum == 4) //Shield
+        {
+            if (timeDiff <= 0.2 + time)combo.Add("S"+string.Format("{0:0.0}", time));
+            else{ combo.Add(string.Format("{0:0.0}", timeDiff-time));
+                combo.Add(string.Format("S"+"{0:0.0}", time));}
+        }
+        if(moveNum == 5) //Jump
+        {
+            if (timeDiff <= 0.2)combo.Add("J");
+            else {combo.Add(string.Format("{0:0.0}", timeDiff)); combo.Add("J");}
         }
     }
 }
