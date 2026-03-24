@@ -194,14 +194,16 @@ public class EnemyCombat : MonoBehaviour
     }
 
     public void TakeDamage(int damage, bool isHeavy){
+        Debug.Log("HIT");
         if (isShielded == false){
-            if (MainManager.Instance.inDef)
+            if (MainManager.Instance.inDef) MainManager.Instance.attacksLanded++;
             currentHealth -= damage;
             healthBar.SetStatus(currentHealth);
 
             if(currentHealth <= 0){Die();}
         }
         else if (isShielded == true && isHeavy){
+            if (MainManager.Instance.inDef) MainManager.Instance.attacksLanded++;
             currentHealth -= damage;
             healthBar.SetStatus(currentHealth);
             //Debug.Log("Shield Broken");

@@ -21,21 +21,21 @@ public partial class DashAction : Action
         if (Away){
             if ((moveScript.Value.GetPlayerDistance() >= 0f && moveScript.Value.Econtroller.getDirection()) 
             ||  (moveScript.Value.GetPlayerDistance() < 0f && !moveScript.Value.Econtroller.getDirection())){
-                moveScript.Value.Dash();
+                moveScript.Value.BotDash();
             }
             else{
                 moveScript.Value.Econtroller.Flip();
-                moveScript.Value.Dash();
+                moveScript.Value.BotDash();
             }
         }
         else{
             if ((moveScript.Value.GetPlayerDistance() >= 0f && moveScript.Value.Econtroller.getDirection()) 
             ||  (moveScript.Value.GetPlayerDistance() < 0f && !moveScript.Value.Econtroller.getDirection())){
-                moveScript.Value.Dash();
+                moveScript.Value.BotDash();
                 moveScript.Value.Econtroller.Flip();
             }
             else{
-                moveScript.Value.Dash();
+                moveScript.Value.BotDash();
             }
         }
         return Status.Success;

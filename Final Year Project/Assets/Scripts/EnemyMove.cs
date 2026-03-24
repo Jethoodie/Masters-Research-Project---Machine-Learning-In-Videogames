@@ -85,6 +85,11 @@ public class EnemyMove : MonoBehaviour
         jump = false;
     }
 
+    public void BotDash()
+    {
+        if (Time.time >= nextDashTime && combat.StaminaCheck(10)){Dash();}
+    }
+
     public void Dash()
     {
         isDashing = true;
@@ -96,10 +101,16 @@ public class EnemyMove : MonoBehaviour
     public void doApproach(float distRatio)
     {
         approach = true;
-        targetLocation = EnemyLoc.position.x - (EnemyLoc.position.x - PlayerLoc.position.x)*distRatio;
+        if (distRatio > 0) targetLocation = MainManager.Instance.CalcTargetLoc(true);
+        else targetLocation = MainManager.Instance.CalcTargetLoc(false);
 
-        if (targetLocation <= -8.4) targetLocation = -8.4f;
-        if (targetLocation >= 8.4) targetLocation = 8.4f;
+        //Original Code, which is now redundant
+        //targetLocation = EnemyLoc.position.x - (EnemyLoc.position.x - PlayerLoc.position.x)*distRatio;
+
+        //if (targetLocation <= -8.4) targetLocation = -8.4f;
+        //if (targetLocation >= 8.4) targetLocation = 8.4f;
+
+
         //Debug.Log(distRatio);
         //Debug.Log(EnemyLoc.position.x);
         //Debug.Log(PlayerLoc.position.x);

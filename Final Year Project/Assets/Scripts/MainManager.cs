@@ -163,12 +163,12 @@ public class MainManager : MonoBehaviour
         cc.runCount += 1;
         //Debug.Log("SV is meant to be " + (1f/cc.runCount)*(dmgDealt/cc.maxDmg) + ((cc.runCount-1f)/cc.runCount)*cc.successVal);
         if (cc.isOffence) cc.successVal = (1f/cc.runCount)*(dmgDealt/cc.maxDmg) + ((cc.runCount-1f)/cc.runCount)*cc.successVal;
-        else if(attacksLanded + blocksLanded >0)
+        else if(attacksLanded + blocksLanded >0){
             cc.successVal = (1f/cc.runCount)*(blocksLanded/(attacksLanded + blocksLanded)) 
-            + ((cc.runCount-1f)/cc.runCount)*cc.successVal;
-            inDef = false;
-            blocksLanded = 0;
-            attacksLanded = 0;
+            + ((cc.runCount-1f)/cc.runCount)*cc.successVal;}
+        inDef = false;
+        blocksLanded = 0;
+        attacksLanded = 0;
 
         //Debug.Log("Dmg dealt was "+ pHealthInstance + " - " + InstancePC.currentHealth + " = " + dmgDealt);
         Debug.Log("NEW SV is " + cc.successVal);
@@ -476,24 +476,30 @@ public class MainManager : MonoBehaviour
 
     public void TakeCombo(List<string> comboList)
     {
-        if (comboList.Count <= 2) return;
+        if (comboList.Count <= 2)
+        {
+            InstancePC.combo = new List<string>{};
+            return;  
+        } 
         int atkCounter = 0;
         int defCounter = 0;
         int stamCost = 0;
         int maxDmg = 0;
         int dmgDealt = eHealthInstance - InstanceEC.currentHealth;
+        bool forceDef = false;
 
         var rand = new Random();
-        float numPicked = rand.Next(0,150);
+        float numPicked = rand.Next(0,100);
     
-        if (numPicked >= 20 + 0.6*data.aggressionScore){ConvertCombo(comboList);}
+        if (numPicked >= 20 + 0.6*data.aggressionScore){ConvertCombo(comboList);
+            forceDef = true;}
 
         foreach (string i in comboList)
         {
-            if (i == "L") {maxDmg += InstancePC.LightDmg; atkCounter++; stamCost += 1;}
-            else if (i == "H") {maxDmg += InstancePC.HeavyDmg; atkCounter++; stamCost += 1;}
-            else if (i == "DT") {atkCounter ++; stamCost += 1;}
-            else if (i == "DA") {defCounter ++; stamCost += 1;}
+            if (i == "L") {maxDmg += InstancePC.LightDmg; atkCounter++; stamCost += 5;}
+            else if (i == "H") {maxDmg += InstancePC.HeavyDmg; atkCounter++; stamCost += 15;}
+            else if (i == "DT") {atkCounter ++; stamCost += 10;}
+            else if (i == "DA") {defCounter ++; stamCost += 10;}
             else if (i.StartsWith("S")) defCounter ++;
 
         }
@@ -508,7 +514,7 @@ public class MainManager : MonoBehaviour
         //Debug.Log("Stealing Combo");
         if (comboWorth > threshold) {
             Debug.Log("ADDING COMBO");
-            if (defCounter > atkCounter)data.ComboList.Add(MakeCombo(false, comboList, sVal, stamCost, maxDmg));
+            if (forceDef || defCounter > atkCounter)data.ComboList.Add(MakeCombo(false, comboList, sVal, stamCost, maxDmg));
             else data.ComboList.Add(MakeCombo(true, comboList, sVal, stamCost, maxDmg));}
             
         InstancePC.combo = new List<string>{};
@@ -568,6 +574,69 @@ public class MainManager : MonoBehaviour
         //File.WriteAllText(Application.persistentDataPath + "/savefile1.json", json);
         Debug.Log("Reset Data at " + path);
         
+    }
+
+    public float CalcTargetLoc(bool approach)
+    {
+        float pLoc = InstanceEC.move.GetPlayerLocation();
+        float eLoc = InstanceEC.move.EnemyLoc.position.x;
+        int simpDist = SimpleDistance(eLoc - pLoc);
+
+        if (approach)
+        {
+            float distToP = 0;
+            if (simpDist == 1)
+            {
+                //if +ve, eD - pD
+                distToP = 0.8f;
+            }
+            else if (simpDist == 2)
+            {
+                distToP = 0.8f + 
+                (Math.Abs(pLoc - eLoc)-0.8f)*(1 - 0.5f*(100f - data.aggressionScore)/100f);
+            }
+            if (pLoc >= eLoc) return pLoc - distToP;
+            else return pLoc + distToP;
+        }
+        else {//Moving away
+
+            if (simpDist == 0)
+            {
+                float distToMove = 8.4f*(1-0.6f*data.aggressionScore/100f);
+
+                if (pLoc >= eLoc)
+                {
+                    if (pLoc - distToMove >= -8.4f) return pLoc - distToMove;
+                    if (distToMove <= 4) return -8.4f;
+                    return pLoc + distToMove;
+                }
+                if (pLoc + distToMove <= 8.4f) return pLoc + distToMove;
+                if (distToMove <= 4) return 8.4f;
+                return pLoc - distToMove;
+            }
+            else if (simpDist == 1)
+            {
+                
+                float distToMove = 4f*(1-0.6f*data.aggressionScore/100f);
+
+                if (pLoc >= eLoc)
+                {
+                    if (eLoc - distToMove >= -8.4f) return eLoc - distToMove;
+                    if (distToMove <= 0.8) return -8.4f;
+                    return pLoc + distToMove;
+                }
+                if (pLoc + distToMove <= 8.4f) return pLoc + distToMove;
+                if (distToMove <= 0.8) return 8.4f;
+                return pLoc - distToMove;
+                
+            }
+            else //(simpDist == 2)
+            {
+                if (eLoc - pLoc > 0 && eLoc <= 8) return eLoc + 0.4f;
+                else if (eLoc >= -8)return eLoc - 0.4f;
+                return eLoc;
+            }
+        }
     }
 }
 
