@@ -491,7 +491,7 @@ public class MainManager : MonoBehaviour
         var rand = new Random();
         float numPicked = rand.Next(0,100);
     
-        if (numPicked >= 20 + 0.6*data.aggressionScore){ConvertCombo(comboList);
+        if (numPicked >= 20 + 0.6*data.aggressionScore){comboList = ConvertCombo(comboList);
             forceDef = true;}
 
         foreach (string i in comboList)
@@ -514,7 +514,7 @@ public class MainManager : MonoBehaviour
         //Debug.Log("Stealing Combo");
         if (comboWorth > threshold) {
             Debug.Log("ADDING COMBO");
-            if (forceDef || defCounter > atkCounter)data.ComboList.Add(MakeCombo(false, comboList, sVal, stamCost, maxDmg));
+            if (forceDef || defCounter > atkCounter)data.ComboList.Add(MakeCombo(false, comboList, 100, stamCost, maxDmg));
             else data.ComboList.Add(MakeCombo(true, comboList, sVal, stamCost, maxDmg));}
             
         InstancePC.combo = new List<string>{};

@@ -1,0 +1,949 @@
+fileFormatVersion: 2
+guid: 4105c40fa8d30d745b4227a7706a7eb8
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4277006122593382863
+    second: p2keybinds_0
+  - first:
+      213: 429067164201235764
+    second: p2keybinds_1
+  - first:
+      213: 7532790862925951752
+    second: p2keybinds_2
+  - first:
+      213: -1788975156259838581
+    second: p2keybinds_3
+  - first:
+      213: 3777685219932879666
+    second: p2keybinds_4
+  - first:
+      213: -770495323641371789
+    second: p2keybinds_5
+  - first:
+      213: -1012750906783017329
+    second: p2keybinds_6
+  - first:
+      213: 477698045372115630
+    second: p2keybinds_7
+  - first:
+      213: -5062714729136921502
+    second: p2keybinds_8
+  - first:
+      213: 5471442430733170947
+    second: p2keybinds_9
+  - first:
+      213: -7553209569063682498
+    second: p2keybinds_10
+  - first:
+      213: 6975274035173521825
+    second: p2keybinds_11
+  - first:
+      213: 3859469784039092575
+    second: p2keybinds_12
+  - first:
+      213: 3404958287152262249
+    second: p2keybinds_13
+  - first:
+      213: -6524369120239656267
+    second: p2keybinds_14
+  - first:
+      213: 1484972730805707596
+    second: p2keybinds_15
+  - first:
+      213: -8680646037827475385
+    second: p2keybinds_16
+  - first:
+      213: 3965086598558218835
+    second: p2keybinds_17
+  - first:
+      213: 1425673743071098513
+    second: p2keybinds_18
+  - first:
+      213: -8982627807170481363
+    second: p2keybinds_19
+  - first:
+      213: -4059903269716594975
+    second: p2keybinds_20
+  - first:
+      213: 5158692135514726686
+    second: p2keybinds_21
+  - first:
+      213: -7537642958486649930
+    second: p2keybinds_22
+  - first:
+      213: -4585671277096958183
+    second: p2keybinds_23
+  - first:
+      213: -7066430547912223578
+    second: p2keybinds_24
+  - first:
+      213: -5260705169738077827
+    second: p2keybinds_25
+  - first:
+      213: -1094545193644206159
+    second: p2keybinds_26
+  - first:
+      213: 2733144455170729824
+    second: p2keybinds_27
+  - first:
+      213: 1585578394832251709
+    second: p2keybinds_28
+  - first:
+      213: -7668644880175251476
+    second: p2keybinds_29
+  - first:
+      213: -4202904898026854609
+    second: p2keybinds_30
+  - first:
+      213: -2871043943527854685
+    second: p2keybinds_31
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: p2keybinds_0
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 503
+        width: 21
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13e86a0979505a4c0800000000000000
+      internalID: -4277006122593382863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: p2keybinds_1
+      rect:
+        serializedVersion: 2
+        x: 186
+        y: 498
+        width: 40
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 435bff2005a54f500800000000000000
+      internalID: 429067164201235764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: p2keybinds_2
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 503
+        width: 19
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80372002169d98860800000000000000
+      internalID: 7532790862925951752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: p2keybinds_3
+      rect:
+        serializedVersion: 2
+        x: 245
+        y: 502
+        width: 60
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b852223e2984c27e0800000000000000
+      internalID: -1788975156259838581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: p2keybinds_4
+      rect:
+        serializedVersion: 2
+        x: 375
+        y: 504
+        width: 16
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23bb75741b80d6430800000000000000
+      internalID: 3777685219932879666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: p2keybinds_5
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 500
+        width: 51
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 373a14dd596ae45f0800000000000000
+      internalID: -770495323641371789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: p2keybinds_6
+      rect:
+        serializedVersion: 2
+        x: 520
+        y: 497
+        width: 71
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f865e338a6cf1f1f0800000000000000
+      internalID: -1012750906783017329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: p2keybinds_7
+      rect:
+        serializedVersion: 2
+        x: 594
+        y: 502
+        width: 20
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eaaad4067df11a600800000000000000
+      internalID: 477698045372115630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: p2keybinds_8
+      rect:
+        serializedVersion: 2
+        x: 611
+        y: 501
+        width: 46
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 264e7aaf6cf9db9b0800000000000000
+      internalID: -5062714729136921502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: p2keybinds_9
+      rect:
+        serializedVersion: 2
+        x: 656
+        y: 502
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 309b9dcd6e77eeb40800000000000000
+      internalID: 5471442430733170947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: p2keybinds_10
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 446
+        width: 21
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3eb0e16aeb9d2790800000000000000
+      internalID: -7553209569063682498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: p2keybinds_11
+      rect:
+        serializedVersion: 2
+        x: 397
+        y: 449
+        width: 21
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a9f58547c62dc060800000000000000
+      internalID: 6975274035173521825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: p2keybinds_12
+      rect:
+        serializedVersion: 2
+        x: 584
+        y: 449
+        width: 21
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f51f00bf1579f8530800000000000000
+      internalID: 3859469784039092575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: p2keybinds_13
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 277
+        width: 162
+        height: 163
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96cabbc9587d04f20800000000000000
+      internalID: 3404958287152262249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: p2keybinds_14
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 278
+        width: 160
+        height: 161
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b2669c4ad8c475a0800000000000000
+      internalID: -6524369120239656267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: p2keybinds_15
+      rect:
+        serializedVersion: 2
+        x: 510
+        y: 279
+        width: 161
+        height: 161
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c43e0d8b4deab9410800000000000000
+      internalID: 1484972730805707596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: p2keybinds_16
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 107
+        width: 160
+        height: 162
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 748246eab66288780800000000000000
+      internalID: -8680646037827475385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: p2keybinds_17
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 107
+        width: 161
+        height: 161
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35a79b2e041d60730800000000000000
+      internalID: 3965086598558218835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: p2keybinds_18
+      rect:
+        serializedVersion: 2
+        x: 377
+        y: 107
+        width: 161
+        height: 161
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 196ba5d37b209c310800000000000000
+      internalID: 1425673743071098513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: p2keybinds_19
+      rect:
+        serializedVersion: 2
+        x: 554
+        y: 107
+        width: 160
+        height: 162
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d23be04f99b475380800000000000000
+      internalID: -8982627807170481363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: p2keybinds_20
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 53
+        width: 21
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ee681a8c7358a7c0800000000000000
+      internalID: -4059903269716594975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: p2keybinds_21
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 56
+        width: 22
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e11e4f25a2b579740800000000000000
+      internalID: 5158692135514726686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: p2keybinds_22
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 56
+        width: 22
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b3cda75aa9e46790800000000000000
+      internalID: -7537642958486649930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: p2keybinds_23
+      rect:
+        serializedVersion: 2
+        x: 623
+        y: 55
+        width: 21
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9178ce7f44c6c50c0800000000000000
+      internalID: -4585671277096958183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: p2keybinds_24
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 15
+        width: 58
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a419b13bdefeed90800000000000000
+      internalID: -7066430547912223578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: p2keybinds_25
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 15
+        width: 47
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7963b145883ef6b0800000000000000
+      internalID: -5260705169738077827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: p2keybinds_26
+      rect:
+        serializedVersion: 2
+        x: 421
+        y: 17
+        width: 16
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b7d93e02f46fc0f0800000000000000
+      internalID: -1094545193644206159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: p2keybinds_27
+      rect:
+        serializedVersion: 2
+        x: 436
+        y: 17
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 067a742b6641ee520800000000000000
+      internalID: 2733144455170729824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: p2keybinds_28
+      rect:
+        serializedVersion: 2
+        x: 450
+        y: 18
+        width: 23
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3ba28b362b110610800000000000000
+      internalID: 1585578394832251709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: p2keybinds_29
+      rect:
+        serializedVersion: 2
+        x: 472
+        y: 13
+        width: 16
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cef39889c10839590800000000000000
+      internalID: -7668644880175251476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: p2keybinds_30
+      rect:
+        serializedVersion: 2
+        x: 605
+        y: 12
+        width: 37
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f272c5063484ca5c0800000000000000
+      internalID: -4202904898026854609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: p2keybinds_31
+      rect:
+        serializedVersion: 2
+        x: 641
+        y: 16
+        width: 24
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ad4c7baeb00828d0800000000000000
+      internalID: -2871043943527854685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      p2keybinds_0: -4277006122593382863
+      p2keybinds_1: 429067164201235764
+      p2keybinds_10: -7553209569063682498
+      p2keybinds_11: 6975274035173521825
+      p2keybinds_12: 3859469784039092575
+      p2keybinds_13: 3404958287152262249
+      p2keybinds_14: -6524369120239656267
+      p2keybinds_15: 1484972730805707596
+      p2keybinds_16: -8680646037827475385
+      p2keybinds_17: 3965086598558218835
+      p2keybinds_18: 1425673743071098513
+      p2keybinds_19: -8982627807170481363
+      p2keybinds_2: 7532790862925951752
+      p2keybinds_20: -4059903269716594975
+      p2keybinds_21: 5158692135514726686
+      p2keybinds_22: -7537642958486649930
+      p2keybinds_23: -4585671277096958183
+      p2keybinds_24: -7066430547912223578
+      p2keybinds_25: -5260705169738077827
+      p2keybinds_26: -1094545193644206159
+      p2keybinds_27: 2733144455170729824
+      p2keybinds_28: 1585578394832251709
+      p2keybinds_29: -7668644880175251476
+      p2keybinds_3: -1788975156259838581
+      p2keybinds_30: -4202904898026854609
+      p2keybinds_31: -2871043943527854685
+      p2keybinds_4: 3777685219932879666
+      p2keybinds_5: -770495323641371789
+      p2keybinds_6: -1012750906783017329
+      p2keybinds_7: 477698045372115630
+      p2keybinds_8: -5062714729136921502
+      p2keybinds_9: 5471442430733170947
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

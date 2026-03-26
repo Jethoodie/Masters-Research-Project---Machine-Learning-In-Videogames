@@ -1,0 +1,923 @@
+fileFormatVersion: 2
+guid: 01dafd3566612004aab1460a7906a7f3
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3725552501777013275
+    second: keybinds_0
+  - first:
+      213: -1222448716187274472
+    second: keybinds_1
+  - first:
+      213: -2746960678822520762
+    second: keybinds_2
+  - first:
+      213: 6557168353418419912
+    second: keybinds_3
+  - first:
+      213: 886682018145978781
+    second: keybinds_4
+  - first:
+      213: -8019820862561906229
+    second: keybinds_5
+  - first:
+      213: -1731426893218277368
+    second: keybinds_6
+  - first:
+      213: -6318257295338271741
+    second: keybinds_7
+  - first:
+      213: 3010275509339380400
+    second: keybinds_8
+  - first:
+      213: -1593125163387620818
+    second: keybinds_9
+  - first:
+      213: 5428833894802433228
+    second: keybinds_10
+  - first:
+      213: -6645538463826011186
+    second: keybinds_11
+  - first:
+      213: 5515740462462449654
+    second: keybinds_12
+  - first:
+      213: 6795685645388274517
+    second: keybinds_13
+  - first:
+      213: -2131904998361887972
+    second: keybinds_14
+  - first:
+      213: -6527869111718516791
+    second: keybinds_15
+  - first:
+      213: -1613229474166885364
+    second: keybinds_16
+  - first:
+      213: -3318800238424828866
+    second: keybinds_17
+  - first:
+      213: -8909183144738913190
+    second: keybinds_18
+  - first:
+      213: -81240447465219333
+    second: keybinds_19
+  - first:
+      213: 5168708525108635352
+    second: keybinds_20
+  - first:
+      213: -5944940220683734616
+    second: keybinds_21
+  - first:
+      213: 6734399940875087979
+    second: keybinds_22
+  - first:
+      213: -6069288276555180572
+    second: keybinds_23
+  - first:
+      213: -7175075142680192504
+    second: keybinds_24
+  - first:
+      213: -5147366644692107049
+    second: keybinds_25
+  - first:
+      213: 5009255857903898115
+    second: keybinds_26
+  - first:
+      213: -3897846398303805711
+    second: keybinds_27
+  - first:
+      213: -5803508524120314503
+    second: keybinds_28
+  - first:
+      213: 2902673636667756705
+    second: keybinds_29
+  - first:
+      213: -5313126688427647541
+    second: keybinds_30
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: keybinds_0
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 498
+        width: 36
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1a9c74f242d3b330800000000000000
+      internalID: 3725552501777013275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keybinds_1
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 502
+        width: 24
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81376839e5df80fe0800000000000000
+      internalID: -1222448716187274472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keybinds_2
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 503
+        width: 20
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64851de01d5d0e9d0800000000000000
+      internalID: -2746960678822520762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keybinds_3
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 502
+        width: 45
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ce10f540edbffa50800000000000000
+      internalID: 6557168353418419912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keybinds_4
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 503
+        width: 16
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d99415009902e4c00800000000000000
+      internalID: 886682018145978781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keybinds_5
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 504
+        width: 51
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc11bb49a6fd3b090800000000000000
+      internalID: -8019820862561906229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keybinds_6
+      rect:
+        serializedVersion: 2
+        x: 282
+        y: 500
+        width: 16
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8089a230a6cb8f7e0800000000000000
+      internalID: -1731426893218277368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keybinds_7
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 497
+        width: 72
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30c87d7277a0158a0800000000000000
+      internalID: -6318257295338271741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keybinds_8
+      rect:
+        serializedVersion: 2
+        x: 451
+        y: 501
+        width: 76
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ba5b3a60a5a6c920800000000000000
+      internalID: 3010275509339380400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keybinds_9
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 446
+        width: 21
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e227b89ca1514e9e0800000000000000
+      internalID: -1593125163387620818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keybinds_10
+      rect:
+        serializedVersion: 2
+        x: 253
+        y: 449
+        width: 21
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc4ac440aa7175b40800000000000000
+      internalID: 5428833894802433228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keybinds_11
+      rect:
+        serializedVersion: 2
+        x: 439
+        y: 449
+        width: 21
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecb947a0afd46c3a0800000000000000
+      internalID: -6645538463826011186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keybinds_12
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 278
+        width: 162
+        height: 162
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f7b25a1ab8db8c40800000000000000
+      internalID: 5515740462462449654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keybinds_13
+      rect:
+        serializedVersion: 2
+        x: 187
+        y: 278
+        width: 162
+        height: 161
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55bd692e6102f4e50800000000000000
+      internalID: 6795685645388274517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keybinds_14
+      rect:
+        serializedVersion: 2
+        x: 366
+        y: 279
+        width: 161
+        height: 161
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1b82c503b3f962e0800000000000000
+      internalID: -2131904998361887972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keybinds_15
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 107
+        width: 162
+        height: 162
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c7e5c701a95865a0800000000000000
+      internalID: -6527869111718516791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keybinds_16
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 107
+        width: 161
+        height: 161
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c04b71b2758ac99e0800000000000000
+      internalID: -1613229474166885364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keybinds_17
+      rect:
+        serializedVersion: 2
+        x: 436
+        y: 107
+        width: 161
+        height: 161
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e34d43454c041f1d0800000000000000
+      internalID: -3318800238424828866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keybinds_18
+      rect:
+        serializedVersion: 2
+        x: 612
+        y: 107
+        width: 162
+        height: 162
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5480faf1293c5480800000000000000
+      internalID: -8909183144738913190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keybinds_19
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 53
+        width: 21
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfa11735e306fdef0800000000000000
+      internalID: -81240447465219333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keybinds_20
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 56
+        width: 21
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d622a2c401fab740800000000000000
+      internalID: 5168708525108635352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keybinds_21
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 56
+        width: 21
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a1b63fed545f7da0800000000000000
+      internalID: -5944940220683734616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keybinds_22
+      rect:
+        serializedVersion: 2
+        x: 682
+        y: 55
+        width: 22
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b60754bd015657d50800000000000000
+      internalID: 6734399940875087979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keybinds_23
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 15
+        width: 47
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e55c7c087e85cba0800000000000000
+      internalID: -6069288276555180572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keybinds_24
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 15
+        width: 18
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80adfc34c230d6c90800000000000000
+      internalID: -7175075142680192504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keybinds_25
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 15
+        width: 55
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d0ce6efe41e098b0800000000000000
+      internalID: -5147366644692107049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keybinds_26
+      rect:
+        serializedVersion: 2
+        x: 483
+        y: 19
+        width: 18
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30e086f99a3748540800000000000000
+      internalID: 5009255857903898115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keybinds_27
+      rect:
+        serializedVersion: 2
+        x: 500
+        y: 14
+        width: 22
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fed0183a5118e9c0800000000000000
+      internalID: -3897846398303805711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keybinds_28
+      rect:
+        serializedVersion: 2
+        x: 521
+        y: 18
+        width: 24
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97d6bd0eebbc57fa0800000000000000
+      internalID: -5803508524120314503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keybinds_29
+      rect:
+        serializedVersion: 2
+        x: 665
+        y: 16
+        width: 44
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a019742b4e584820800000000000000
+      internalID: 2902673636667756705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keybinds_30
+      rect:
+        serializedVersion: 2
+        x: 708
+        y: 17
+        width: 16
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcd5f915d6bf346b0800000000000000
+      internalID: -5313126688427647541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      keybinds_0: 3725552501777013275
+      keybinds_1: -1222448716187274472
+      keybinds_10: 5428833894802433228
+      keybinds_11: -6645538463826011186
+      keybinds_12: 5515740462462449654
+      keybinds_13: 6795685645388274517
+      keybinds_14: -2131904998361887972
+      keybinds_15: -6527869111718516791
+      keybinds_16: -1613229474166885364
+      keybinds_17: -3318800238424828866
+      keybinds_18: -8909183144738913190
+      keybinds_19: -81240447465219333
+      keybinds_2: -2746960678822520762
+      keybinds_20: 5168708525108635352
+      keybinds_21: -5944940220683734616
+      keybinds_22: 6734399940875087979
+      keybinds_23: -6069288276555180572
+      keybinds_24: -7175075142680192504
+      keybinds_25: -5147366644692107049
+      keybinds_26: 5009255857903898115
+      keybinds_27: -3897846398303805711
+      keybinds_28: -5803508524120314503
+      keybinds_29: 2902673636667756705
+      keybinds_3: 6557168353418419912
+      keybinds_30: -5313126688427647541
+      keybinds_4: 886682018145978781
+      keybinds_5: -8019820862561906229
+      keybinds_6: -1731426893218277368
+      keybinds_7: -6318257295338271741
+      keybinds_8: 3010275509339380400
+      keybinds_9: -1593125163387620818
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
